@@ -16,7 +16,8 @@ social: true
 Hi, I am an Applied Scientist at Microsoft, working on AI Agents to automate tasks in large businesses.
 
 <p><strong>Current Focus</strong>
-<br> I own the AI Evals and quality strategy for our document-to-structured data extraction agent that powers <a href="https://learn.microsoft.com/en-us/power-apps/user/form-filling-assistance">Form Fill in PowerApps</a> - leading synthetic data generation pipeline design, evals & metric design, error analysis, A/B experimentation, and curating data for and running SFT experiments. I am also exploring how I can make its tasks verifiable for reinforcement learning training for multi-turn, multi-tool use scenarios.
+<br> I work on agent systems, with a focus on evaluation, memory, and reliability. In Microsoft Copilot Studio, I develop offline evaluation methodology for <a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview">memory in agents that automate complex enterprise workflows</a>, measuring whether accumulated experience improves task success and efficiency over an agent's lifetime. This involves designing synthetic data and QC pipelines for long-horizon sequences of dependent tasks over persistent worlds, and building LLM judges that pinpoint agent errors and whether they are attributable to memory.
+<br><br> Before this, I designed and built a multi-step, multi-tool agent for <a href="https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/power-apps-mcp-server#invoke_data_entry">structured information retrieval over enterprise documents</a> in Power Apps, cutting median latency by 50% and p95 latency by 4x, and owned its evals, metric design, and Responsible AI testing.
 </p>
 
 <p><strong>Research Background</strong>
